@@ -12,7 +12,7 @@ CONFIG += c++17
 SUBMISSION_PATH = ../submission
 
 isEmpty(MOCK_LIB) {
-    MOCK_LIB=/tmp/practicum-qt-mocks
+    MOCK_LIB = $$PWD/../../mocks_library
 }
 
 INCLUDEPATH += $$SUBMISSION_PATH

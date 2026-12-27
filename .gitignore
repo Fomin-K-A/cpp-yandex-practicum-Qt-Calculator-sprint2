@@ -1,0 +1,58 @@
+# Qt Creator
+.qtcreator/
+*.pro.user*
+*.pri.user*
+*.qbs.user*
+*.autosave
+
+# Shadow builds and local build configurations
+[Bb]uild/
+[Bb]uild-*/
+[Dd]ebug/
+[Rr]elease/
+RelWithDebInfo/
+MinSizeRel/
+.vs/
+
+# qmake
+.qmake.stash
+.qmake.cache
+.qmake.super
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*.Debug
+object_script.*.Release
+
+# Qt-generated sources
+moc_*.cpp
+moc_*.h
+moc_*.cpp.d
+*.moc
+ui_*.h
+qrc_*.cpp
+qmake_qmake_*.qrc
+
+# Compilers and debuggers
+*.obj
+*.o
+*.pch
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.tlog
+*.VC.db
+*.VC.opendb
+*.exe.manifest
+*.dSYM/
+*.app/
+/final-task/submission/submission
+/final-task/tests/tests
+
+# Operating systems
+Thumbs.db
+[Dd]esktop.ini
+.DS_Store
